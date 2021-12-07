@@ -1,7 +1,6 @@
-## Client
 ### Parameters
 ```
-locale (str, optional):
+locale (str, optional)
   The language to use in Crunchyroll
   E.g.: en-US, it-IT...
   Default to en-US
