@@ -14,3 +14,5 @@
 ### [Series](https://github.com/stefanodvx/crunchyroll/wiki/Series)
 ### [Panel](https://github.com/stefanodvx/crunchyroll/wiki/Panel)
 ### [Collection](https://github.com/stefanodvx/crunchyroll/wiki/Collection)
+### [Images](https://github.com/stefanodvx/crunchyroll/wiki/Images)
+### [Image](https://github.com/stefanodvx/crunchyroll/wiki/Image)
