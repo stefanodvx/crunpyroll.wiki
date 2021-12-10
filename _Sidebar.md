@@ -1,12 +1,14 @@
+---
 ## Setup
 ### [Client](https://github.com/stefanodvx/crunchyroll/wiki/Client)
-
-# Methods
-### []()
-### []()
-### []()
-### []()
-### []()
-### []()
-
-# Types
+---
+## Methods
+### [Search](https://github.com/stefanodvx/crunchyroll/wiki/Search)
+### [Get Series](https://github.com/stefanodvx/crunchyroll/wiki/Get-Series)
+### [Get Seasons](https://github.com/stefanodvx/crunchyroll/wiki/Get-Seasons)
+### [Get Episodes](https://github.com/stefanodvx/crunchyroll/wiki/Get-Episodes)
+### [Get Streams](https://github.com/stefanodvx/crunchyroll/wiki/Get-Streams)
+### [Browse](https://github.com/stefanodvx/crunchyroll/wiki/Browse)
+### [News Feed](https://github.com/stefanodvx/crunchyroll/wiki/News-Feed)
+---
+## Types
