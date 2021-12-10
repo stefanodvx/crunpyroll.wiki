@@ -13,7 +13,7 @@ Search series
 ---
 
 ### Returns
-`List` - On success, list of `Collection` is returned
+`List` - On success, list of [`Collection`](https://github.com/stefanodvx/crunchyroll/wiki/Collection) is returned
 
 ---
 
