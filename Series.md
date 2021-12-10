@@ -12,7 +12,7 @@
 
 **maturity_ratings** (`List`) - List of series' maturity ratings
 
-**images** (`Images`) - Images gallery of this series
+**images** ([`Images`](https://github.com/stefanodvx/crunchyroll/wiki/Images)) - Images gallery of this series
 
 **episode_count** (`int`) - Series' episodes count
 
