@@ -1,6 +1,6 @@
 ---
 
-News Feed
+Get Crunchyroll news feed
 
 ---
 
