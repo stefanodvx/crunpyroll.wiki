@@ -10,7 +10,7 @@
 
 **type** (`str`) - //
 
-**images** (`Images`) - Images gallery of this panel
+**images** ([`Images`](https://github.com/stefanodvx/crunchyroll/wiki/Images)) - Images gallery of this panel
 
 **last_public** (`str`) - Last time this panel got updated
 
