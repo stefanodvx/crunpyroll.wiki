@@ -4,4 +4,4 @@
 
 **total** (`int`) - Number of items in this collection.
 
-**items** (`List`) - List of `Panel`.
+**items** (`List`) - List of [`Panel`](https://github.com/stefanodvx/crunchyroll/wiki/Panel).
