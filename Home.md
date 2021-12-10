@@ -1,3 +1,4 @@
+# Documentation
 <img src="https://img1.ak.crunchyroll.com/i/spire4/ccdf7b7f7082c7ea2f63a494b0de25cf1632141752_thumb.png" align="left" />
 <p>
 Welcome, in this wiki I will explain all you
