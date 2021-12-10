@@ -1,13 +1,24 @@
+---
+
+#### Initialize Crunchyroll Client and login
+
+---
+
 ### Parameters
-```
-locale (str, optional)
-  The language to use in Crunchyroll
-  E.g.: en-US, it-IT...
-  Default to en-US
-```
+
+**email** (`str`) - Email or username of the account.
+
+**password** (`str`) - Password of the account.
+
+**locale** (`str`, optional) - Language of Crunchyroll, for  
+example: `en-US`, `de-DE`, `fr-FR`... Default to `en-US`
+
+---
+
 ### Example
+
 ```python3
 from crunchyroll_beta import Crunchyroll
 
-cr = Crunchyroll("it-IT")
+cr = Crunchyroll("email", "password", "it-IT")
 ```
