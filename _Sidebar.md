@@ -13,3 +13,5 @@
 ---
 ## Types
 ### [Series](https://github.com/stefanodvx/crunchyroll/wiki/Series)
+### [Panel](https://github.com/stefanodvx/crunchyroll/wiki/Panel)
+### [Collection](https://github.com/stefanodvx/crunchyroll/wiki/Collection)
