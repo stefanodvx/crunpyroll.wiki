@@ -12,3 +12,4 @@
 ### [News Feed](https://github.com/stefanodvx/crunchyroll/wiki/News-Feed)
 ---
 ## Types
+### [Series](https://github.com/stefanodvx/crunchyroll/wiki/Series)
