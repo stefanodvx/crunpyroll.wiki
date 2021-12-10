@@ -1,6 +1,6 @@
 ---
 
-#### Initialize Crunchyroll Client and login
+Initialize Crunchyroll Client and login
 
 ---
 
