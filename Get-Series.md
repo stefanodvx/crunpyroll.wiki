@@ -11,7 +11,7 @@ Get info about a series
 ---
 
 ### Returns
-`Series` - On success, `Series` object is returned
+`Series` - On success, [`Series`](https://github.com/stefanodvx/crunchyroll/wiki/Series) object is returned
 
 ---
 
