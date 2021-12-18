@@ -18,9 +18,10 @@ Get info about a series
 ### Example
 
 ```python3
-from crunchyroll_beta import Crunchyroll
+from crunchyroll_beta.sync import Crunchyroll
 
 cr = Crunchyroll("email", "password", "it-IT")
+cr.start()
 series_id = cr.search("Attack on Titan")[0].items[0].id
 info = cr.get_series(series_id)
 
