@@ -18,7 +18,8 @@ example: `en-US`, `de-DE`, `fr-FR`... Default to `en-US`
 ### Example
 
 ```python3
-from crunchyroll_beta import Crunchyroll
+from crunchyroll_beta.sync import Crunchyroll
 
 cr = Crunchyroll("email", "password", "it-IT")
+cr.start()
 ```
