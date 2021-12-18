@@ -20,9 +20,10 @@ Browse Crunchyroll catalog
 ### Example
 
 ```python3
-from crunchyroll_beta import Crunchyroll
+from crunchyroll_beta.sync import Crunchyroll
 
 cr = Crunchyroll("email", "password", "it-IT")
+cr.start()
 most_famous_series = cr.browse(sort_by="popularity")[0]
 
 ```
