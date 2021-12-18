@@ -18,9 +18,10 @@ Get Crunchyroll news feed
 ### Example
 
 ```python3
-from crunchyroll_beta import Crunchyroll
+from crunchyroll_beta.sync import Crunchyroll
 
 cr = Crunchyroll("email", "password", "it-IT")
+cr.start()
 last_100_news = cr.news_feed(n=100)
 
 ```
